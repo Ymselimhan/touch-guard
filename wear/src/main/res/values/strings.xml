@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">TouchGuard</string>
+    <string name="tile_label">TouchGuard Kilidi</string>
+    <string name="tile_description">S21 FE dokunmatiğini tek dokunuşla dondur veya ekranı kilitle</string>
+</resources>

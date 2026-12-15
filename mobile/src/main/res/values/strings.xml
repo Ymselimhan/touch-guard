@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">TouchGuard</string>
+    <string name="accessibility_service_label">TouchGuard Dokunmatik Kilidi</string>
+    <string name="accessibility_service_description">Galaxy Watch 7 üzerinden telefonun dokunmatiğini anında dondurmak, siyah perde açmak veya ekranı kilitlemek için kullanılır.</string>
+</resources>
